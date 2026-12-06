@@ -1,20 +1,16 @@
 {
-  "name": "du-hast-keinen-plan-jack",
+  "name": "nachtschicht-quizclub",
+  "version": "2.0.0-rc.1",
   "private": true,
-  "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.2.1",
-    "vite": "^5.0.0",
-    "vite-plugin-pwa": "^0.17.4"
+    "build": "node game/build.js",
+    "dev": "node game/build.js && node game/server.js",
+    "start": "node game/server.js",
+    "preview": "node game/server.js",
+    "test": "node --test game/quiz.test.js"
   }
 }
